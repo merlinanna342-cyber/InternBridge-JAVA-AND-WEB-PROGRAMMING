@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account | InternBridge</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+<header class="site-header compact"><div class="nav-wrap"><a class="brand" href="home.html"><span class="brand-mark">IB</span><span>Intern<span>Bridge</span></span></a><a class="back-link" href="home.html">← Back to home</a></div></header>
+<main class="auth-layout">
+<section class="auth-visual">
+  <span class="eyebrow">WELCOME TO INTERNBRIDGE</span>
+  <h1>Your next opportunity starts with one account.</h1>
+  <p>Register once and access your student dashboard through a secure session-based login.</p>
+  <div class="feature-line"><span>✓</span><div><b>Fast registration</b><small>Simple fields with instant validation</small></div></div>
+  <div class="feature-line"><span>✓</span><div><b>Server-side verification</b><small>Credentials are checked securely by Java Servlets</small></div></div>
+  <div class="feature-line"><span>✓</span><div><b>Personal dashboard</b><small>Access is restricted until you log in</small></div></div>
+</section>
+<section class="auth-card">
+  <div class="form-heading"><div class="form-logo">IB</div><div><span class="eyebrow">NEW ACCOUNT</span><h2>Create your account</h2></div></div>
+  <p class="form-intro">Start your internship journey in less than a minute.</p>
+  <form id="regForm" action="RegisterServlet" method="post" onsubmit="return validateRegister()">
+    <label for="username">Username</label><div class="input-wrap"><span>◉</span><input type="text" id="username" name="username" placeholder="Choose a username" autocomplete="username"></div><span id="unameErr" class="error"></span>
+    <label for="email">Email address</label><div class="input-wrap"><span>@</span><input type="text" id="email" name="email" placeholder="you@example.com" autocomplete="email"></div><span id="emailErr" class="error"></span>
+    <label for="password">Password</label><div class="input-wrap"><span>◆</span><input type="password" id="password" name="password" placeholder="Minimum 6 characters" autocomplete="new-password"><button type="button" class="show-pass" onclick="togglePassword('password',this)">Show</button></div><span id="passErr" class="error"></span>
+    <button class="btn primary full" type="submit">Create account <span>→</span></button>
+  </form>
+  <p class="switch">Already registered? <a href="login.html">Sign in</a></p>
+  <div class="security-note">🔒 Your account is protected by server-side validation and session tracking.</div>
+</section>
+</main>
+<script src="js/validation.js"></script>
+</body>
+</html>

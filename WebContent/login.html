@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sign In | InternBridge</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="auth-body">
+<header class="site-header compact"><div class="nav-wrap"><a class="brand" href="home.html"><span class="brand-mark">IB</span><span>Intern<span>Bridge</span></span></a><a class="back-link" href="home.html">← Back to home</a></div></header>
+<main class="auth-layout login-layout">
+<section class="auth-visual login-visual">
+  <span class="eyebrow">WELCOME BACK</span>
+  <h1>Continue where your internship journey begins.</h1>
+  <p>Sign in to open your session-protected student dashboard.</p>
+  <div class="quote-card"><span>“</span><p>Small steps today can become meaningful experience tomorrow.</p><small>— InternBridge student journey</small></div>
+</section>
+<section class="auth-card">
+  <div class="form-heading"><div class="form-logo">IB</div><div><span class="eyebrow">SECURE LOGIN</span><h2>Welcome back</h2></div></div>
+  <p class="form-intro">Enter your registered credentials to continue.</p>
+  <div id="loginMessage"></div>
+  <form id="loginForm" action="LoginServlet" method="post" onsubmit="return validateLogin()">
+    <label for="lusername">Username</label><div class="input-wrap"><span>◉</span><input type="text" id="lusername" name="username" placeholder="Your username" autocomplete="username"></div><span id="lunameErr" class="error"></span>
+    <label for="lpassword">Password</label><div class="input-wrap"><span>◆</span><input type="password" id="lpassword" name="password" placeholder="Your password" autocomplete="current-password"><button type="button" class="show-pass" onclick="togglePassword('lpassword',this)">Show</button></div><span id="lpassErr" class="error"></span>
+    <button class="btn primary full" type="submit">Sign in <span>→</span></button>
+  </form>
+  <p class="switch">New to InternBridge? <a href="register.html">Create an account</a></p>
+  <div class="security-note">🔐 Session protected • 30 minute inactivity timeout</div>
+</section>
+</main>
+<script src="js/validation.js"></script>
+</body>
+</html>
